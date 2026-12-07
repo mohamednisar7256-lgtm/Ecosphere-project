@@ -1,0 +1,17 @@
+.dash-hero { padding-top: 120px; }
+.dash-hero-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 16px;
+  background: linear-gradient(135deg, var(--mint), #ffffff);
+  border-radius: var(--radius);
+  padding: 30px;
+}
+
+.impact-image-card { text-align: center; }
+.impact-svg { width: 100px; height: 100px; margin: 0 auto 10px auto; display: block; }
+
+.stat-mini { text-align: center; }
+.stat-mini h2 { font-size: 1.6rem; color: var(--leaf); }

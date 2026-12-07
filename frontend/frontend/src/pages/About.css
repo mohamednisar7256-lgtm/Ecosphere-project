@@ -1,0 +1,41 @@
+.about-split {
+  display: grid;
+  grid-template-columns: 1.3fr 0.7fr;
+  gap: 40px;
+  align-items: center;
+}
+.about-split p { color: #38493f; line-height: 1.7; }
+.about-icon {
+  font-size: 6rem;
+  text-align: center;
+}
+
+.approach-card { text-align: center; }
+.approach-icon { font-size: 2.2rem; margin-bottom: 10px; transition: transform 0.3s ease; }
+.approach-card:hover .approach-icon { transform: rotate(12deg) scale(1.15); }
+
+.timeline {
+  max-width: 620px;
+  margin: 0 auto;
+  border-left: 3px solid var(--leaf-light);
+  padding-left: 24px;
+}
+.timeline-item {
+  position: relative;
+  margin-bottom: 30px;
+}
+.timeline-dot {
+  position: absolute;
+  left: -31px;
+  top: 4px;
+  width: 14px;
+  height: 14px;
+  border-radius: 50%;
+  background: var(--leaf);
+  box-shadow: 0 0 0 4px rgba(63,163,77,0.2);
+}
+.timeline-item strong { color: var(--forest); }
+
+@media (max-width: 900px) {
+  .about-split { grid-template-columns: 1fr; text-align: center; }
+}

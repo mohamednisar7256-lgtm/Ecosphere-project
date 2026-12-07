@@ -1,0 +1,18 @@
+.contact-form { max-width: 640px; margin: 0 auto; text-align: left; }
+.two-col { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+
+.contact-info-card { text-align: center; }
+.contact-icon { font-size: 1.8rem; margin-bottom: 8px; }
+
+.map-placeholder {
+  text-align: center;
+  padding: 60px 20px;
+  font-size: 1.1rem;
+  color: #4b5f56;
+  max-width: 700px;
+  margin: 0 auto;
+}
+
+@media (max-width: 600px) {
+  .two-col { grid-template-columns: 1fr; }
+}

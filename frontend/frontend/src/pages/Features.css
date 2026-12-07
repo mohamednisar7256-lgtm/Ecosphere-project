@@ -1,0 +1,29 @@
+.feature-card { text-align: center; }
+.feature-icon { font-size: 2.2rem; margin-bottom: 10px; transition: transform 0.3s ease; }
+.feature-card:hover .feature-icon { transform: translateY(-6px) scale(1.15); }
+
+.cta-strip2 {
+  background: linear-gradient(135deg, var(--forest), var(--leaf));
+  color: #fff;
+  border-radius: var(--radius);
+  margin: 0 24px;
+  text-align: center;
+}
+.cta-strip2 h2 { color: #fff; }
+.cta-strip2 p { color: #e5f5e6; }
+
+.terms-block { max-width: 720px; margin: 0 auto; color: #cfe8d1; }
+.terms-block h3 { color: #fff; text-align: center; margin-bottom: 16px; }
+.terms-block li {
+  padding: 8px 0 8px 22px;
+  position: relative;
+  font-size: 0.88rem;
+  border-bottom: 1px solid rgba(255,255,255,0.1);
+}
+.terms-block li::before {
+  content: '🍃';
+  position: absolute;
+  left: 0;
+  top: 8px;
+  font-size: 0.8rem;
+}

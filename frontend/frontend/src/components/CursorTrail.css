@@ -1,0 +1,19 @@
+.cursor-trail-root {
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  z-index: 9999;
+}
+
+.cursor-dot {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 14px;
+  height: 14px;
+  pointer-events: none;
+}
+
+@media (max-width: 768px) {
+  .cursor-trail-root { display: none; }
+}

@@ -1,0 +1,47 @@
+.admin-hero {
+  padding-top: 120px;
+  background: linear-gradient(135deg, var(--forest), var(--leaf));
+  color: #fff;
+}
+.admin-hero h1 { color: #fff; }
+.admin-hero p { color: #e5f5e6; }
+
+.approval-card { text-align: center; }
+
+.table-card { overflow-x: auto; }
+table { width: 100%; border-collapse: collapse; font-size: 0.88rem; }
+th, td { text-align: left; padding: 10px 12px; border-bottom: 1px solid var(--mint); }
+th { color: var(--forest); }
+
+.role-pill {
+  padding: 3px 10px;
+  border-radius: 999px;
+  font-size: 0.72rem;
+  font-weight: 700;
+  color: #fff;
+}
+.role-pill.admin { background: var(--amber); color: #4a3400; }
+.role-pill.user { background: var(--leaf); }
+
+.log-card ul { display: flex; flex-direction: column; gap: 10px; }
+.log-card li {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+  flex-wrap: wrap;
+  font-size: 0.85rem;
+  border-bottom: 1px solid var(--mint);
+  padding-bottom: 8px;
+}
+.log-action {
+  padding: 3px 10px;
+  border-radius: 999px;
+  font-size: 0.7rem;
+  font-weight: 700;
+  color: #fff;
+  text-transform: uppercase;
+}
+.log-action.create { background: var(--leaf); }
+.log-action.update { background: var(--amber); color: #4a3400; }
+.log-action.delete { background: #e0554a; }
+.log-card em { margin-left: auto; color: #8aa08f; font-style: normal; font-size: 0.75rem; }

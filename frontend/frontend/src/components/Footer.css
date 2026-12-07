@@ -1,0 +1,26 @@
+.site-footer {
+  background: linear-gradient(135deg, var(--forest) 0%, #123a2d 100%);
+  color: #d8f0da;
+  margin-top: 60px;
+  padding: 50px 0 24px 0;
+}
+
+.footer-extra {
+  margin-bottom: 30px;
+}
+
+.footer-bottom {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 12px;
+  border-top: 1px solid rgba(255,255,255,0.15);
+  padding-top: 20px;
+  font-size: 0.85rem;
+}
+
+.site-footer .footer-bottom span,
+.site-footer .footer-bottom > div span {
+  color: var(--white);
+}
